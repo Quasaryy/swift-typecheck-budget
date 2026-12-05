@@ -199,7 +199,7 @@ ranks by it.
 
 - Slava Pestov, [Roadmap for improving the type checker](https://forums.swift.org/t/roadmap-for-improving-the-type-checker/82952), Swift Forums
 - Swift 6.4.2 sources: [`LangOptions.h`](https://github.com/swiftlang/swift/blob/swift-6.4.2-RELEASE/include/swift/Basic/LangOptions.h) (the limits), [`ConstraintSystem.cpp`](https://github.com/swiftlang/swift/blob/swift-6.4.2-RELEASE/lib/Sema/ConstraintSystem.cpp) (`isTooComplex`), [`CSStep.cpp`](https://github.com/swiftlang/swift/blob/swift-6.4.2-RELEASE/lib/Sema/CSStep.cpp) (the counter reset)
-- The article this tool comes from: link will be added after publication.
+- The article this tool comes from: [“Unable to type-check in reasonable time” in SwiftUI: what the compiler actually counts and how to fix it](https://medium.com/@quasaryy/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8).
 
 ## License
 
